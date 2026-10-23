@@ -1,0 +1,1 @@
+descrição do processo sincronização offline-online
